@@ -198,19 +198,19 @@ class _LoginPageState extends State<LoginPage> {
                 child: ElevatedButton(
                   onPressed: _login, // Function to call on button press
                   style: ButtonStyle(
-                    backgroundColor: WidgetStateProperty.resolveWith<Color>(
-                      (Set<WidgetState> states) {
-                        if (states.contains(WidgetState.hovered)) {
+                    backgroundColor: MaterialStateProperty.resolveWith<Color>(
+                      (Set<MaterialState> states) {
+                        if (states.contains(MaterialState.hovered)) {
                           return Colors.orange.withOpacity(0.8); // Change color on hover
-                        } else if (states.contains(WidgetState.pressed)) {
+                        } else if (states.contains(MaterialState.pressed)) {
                           return Colors.orange.withOpacity(0.6); // Change color on press
                         }
                         return Colors.orange; // Default color
                       },
                     ),
-                    padding: WidgetStateProperty.all<EdgeInsets>(
+                    padding: MaterialStateProperty.all<EdgeInsets>(
                         const EdgeInsets.symmetric(horizontal: 40, vertical: 15)), // Button padding
-                    shape: WidgetStateProperty.all<RoundedRectangleBorder>(
+                    shape: MaterialStateProperty.all<RoundedRectangleBorder>(
                       RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(20), // Rounded corners
                       ),
